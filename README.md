@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AAPKA_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=therkchaudhary&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
@@ -65,10 +65,10 @@
 ## 📫 Connect With Me
 
 <p align="left">
-  <a href="AAPKA_LINKEDIN_URL" target="_blank">
+  <a href="https://www.linkedin.com/in/rahul-chaudhary-dev/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="AAPKA_PORTFOLIO_URL" target="_blank">
+  <a href="https://rahul-chaudhary-portfolio.onrender.com/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:rkchaudhary1270@gmail.com">
