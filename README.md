@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Rahul Kumar Chaudhary</h1>
+<h1 align="center">Hi 👋, I'm Rahul Chaudhary</h1>
 
 <h3 align="center">Full Stack Developer (MERN Stack) | REST API Engineering | DSA in Java</h3>
 
