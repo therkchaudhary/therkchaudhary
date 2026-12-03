@@ -15,9 +15,11 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Computer Science & Engineering student at **IIMT College of Engineering, AKTU (2023–2027)**.
+  
 - 💻 I build end-to-end full-stack web applications using the **MERN Stack (MongoDB, Express.js, React.js, Node.js)**, focusing on scalable RESTful APIs, secure JWT authentication, and responsive UIs.
+  
 - 💼 Former **Full Stack Intern at TalentXMinds** (Jun 2026 – Aug 2026).
-- 🏆 Cleared internal selection round of **Smart India Hackathon (SIH)** for *"Real-Time Public Transport Tracking for Small Cities"*.
+
 - ⚡ Areas I enjoy working on:
   - Building scalable full-stack web applications
   - Designing RESTful APIs & optimized MongoDB schemas
